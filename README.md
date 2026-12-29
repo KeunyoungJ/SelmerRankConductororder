@@ -47,7 +47,7 @@ $$
 
 For totally real $K$, these bounds improve to $21/20-3B_K/10$ and $3B_K/8$, respectively.
 
-All four declarations take inputs for field counts, lattice discrepancy, Brauer restriction, and the wild potentially multiplicative conductor comparison. The rank declarations also take local root-number data, stability, and the Kramer–Tunnell sign identity. The first rank bound uses 2- and 3-primary Sha finiteness over $K(E[2])$ and absolute rank parity. The other two rank proofs use quadratic-extension parity at 2 and, for totally real fields, 5-primary Selmer parity. [Assumptions](Design/Assumptions.md#명시적-가정과-외부-입력) · [Lean types and dependencies](Data/Verification/Final-dependencies.log)
+All four declarations take inputs for field counts, lattice discrepancy, Brauer restriction, and the wild potentially multiplicative conductor comparison. The rank declarations also take local root-number data, stability, and the Kramer–Tunnell sign identity. The first rank bound uses 2- and 3-primary Sha finiteness over $K(E[2])$ and absolute rank parity. The other two rank proofs use quadratic-extension parity at 2 and, for totally real fields, 5-primary Selmer parity. [Assumptions](Design/Assumptions.md#explicit-assumptions-and-external-inputs) · [Lean types and dependencies](Data/Verification/Final-dependencies.log)
 
 ## Build and verify
 
