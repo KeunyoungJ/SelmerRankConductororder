@@ -71,7 +71,7 @@ run_cmd do
           n == ``point_sha_finiteness_of_sav || n == ``SilvermanWeierstrassModel) then
         throwError "unexpected Sha finiteness path: {n}"
       if root == ``short_rank_from_closed_point && fromType.contains ``ManuscriptVojta then
-        throwError "S still assumes ManuscriptVojta"
+        throwError "The closed-point rank theorem still assumes ManuscriptVojta"
       if root == ``relative_rank_orbit_conductor && (n == ``AbsolutePointHeightBound ||
           n == ``OAI.NumberTheory.Vojta.Geometry.ClosedPointTruncatedBound) then
         throwError "unexpected absolute input: {n}"

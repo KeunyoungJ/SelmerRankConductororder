@@ -15,7 +15,7 @@ structure ShortModel where
 
 namespace ShortModel
 
-/-- The polynomial denoted by $F(A,B)$ in the conductor manuscript. -/
+/-- The discriminant polynomial $4A^3+27B^2$. -/
 def F (E : ShortModel) : ℤ := 4 * E.A ^ 3 + 27 * E.B ^ 2
 
 /-- The signed discriminant of the equation. -/
@@ -27,7 +27,7 @@ def IsNonsingular (E : ShortModel) : Prop := E.F ≠ 0
 def IsPrimitive (E : ShortModel) : Prop :=
   ∀ p : ℕ, Nat.Prime p → ¬ ((p : ℤ) ^ 4 ∣ E.A ∧ (p : ℤ) ^ 6 ∣ E.B)
 
-/-- Naive height in the normalization of the conductor manuscript. -/
+/-- Naive height of a short Weierstrass model. -/
 def height (E : ShortModel) : ℕ := max (4 * E.A.natAbs ^ 3) (27 * E.B.natAbs ^ 2)
 
 /-- Multiply the coefficients by the fourth and sixth powers of an integer. -/

@@ -56,7 +56,7 @@ theorem spacing_count_of_chartDiagonal (v : FinitePrime K) {n m : ℕ} (hm : m <
     _ ≤ ∑ _c : MarkedChart, C*Y^β := Finset.sum_le_sum (fun c _ => hcard c)
     _ = _ := by simp [Finset.sum_const,nsmul_eq_mul]; ring
 
-/-- H eq:wseries from the single chart inequality for n with n/(n-1)<s. -/
+/-- The marked-series estimate from the single chart inequality for n with n/(n-1)<s. -/
 theorem markedSeries_of_chartDiagonal (v : FinitePrime K) {n m : ℕ} (hm : m < n)
     {τ s : ℝ} (hτ : 0 < τ) (hs : spacingAlpha n m < s) (h : ChartDiagonalInequality v n m τ) :
     Summable (markedSeriesWeight τ s : K → ℝ) := by

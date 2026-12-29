@@ -68,7 +68,7 @@ theorem bounded_field_count (C : ℕ → ℕ → ℕ) (hf : FieldCountInput C)
     rw [Finset.sum_range_succ,add_mul]
     linarith
 
-/-- Formula eq:field-count follows with a single constant uniform in M. -/
+/-- The field count bound is uniform in M. -/
 theorem bounded_field_count_epsilon (C : ℕ → ℕ → ℕ) (hf : FieldCountInput C)
     (D : ℕ) (ε : ℝ) (he : 0 < ε) :
     ∃ B : ℝ, 0 ≤ B ∧ ∀ M : ℕ, 0 < M →
@@ -98,7 +98,7 @@ theorem finite_encoded_classes {α : Type} {D M B : ℕ}
 
 variable {K : Type} [Field K] [NumberField K] (F : Family K)
 
-/-- H, lem:field: once the cocycle construction and ramification proof give
+/-- Once the cocycle construction and ramification proof give
 the injective encoding, the small individual Selmer bound follows uniformly
 in the conductor. D, A and B are the fixed degree, prime-support multiplier
 and code-count bound. -/

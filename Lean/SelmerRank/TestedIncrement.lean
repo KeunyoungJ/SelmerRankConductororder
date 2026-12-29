@@ -1,7 +1,7 @@
 import SelmerRank.ShellComparison
 import SelmerRank.ActualMatchingLimit
 
-/-! H, eq:compare → eq:central and eq:transfer. Only the empirical
+/-! Only the empirical
 difference from a scalar multiple of the actual pair count is needed. -/
 
 set_option autoImplicit false

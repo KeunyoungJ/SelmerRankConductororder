@@ -12,7 +12,7 @@ open Conductor.Diagonal Conductor.Diagonal.Graph
 
 variable {K : Type} [Field K] [NumberField K] {n : ℕ} [NeZero n]
 
-/-- The marked divisor in S pulls back to its reduced inverse image
+/-- The marked divisor pulls back to its reduced inverse image
 plus the second exceptional divisor. The two blowups are compared
 over the tuple space and the comparison preserves the base field. -/
 theorem manuscript_graph_boundary (K : Type) [Field K] [NumberField K]

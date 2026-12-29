@@ -63,7 +63,7 @@ theorem squareDiscNorm_le_bad_mul_quotient_sq (hC : LocalConductorInput K)
     Ideal.absNorm_pos_of_nonZeroDivisors ⟨_,mem_nonZeroDivisors_of_ne_zero (D.badIdeal x).property⟩
   exact_mod_cast Nat.le_of_dvd (Nat.mul_pos hp (pow_pos (conductorQuotient_norm_pos hC _) _)) hd
 
-/-- The actual cutoff in the small-bad-ideal part of H, prop:ar189.
+/-- The cutoff for the small bad-ideal contribution.
 Every positive square-discriminant valuation is retained by the
 definition in InvariantPairIdealFactor. -/
 theorem smallBad_conductor_cutoff (hC : LocalConductorInput K)

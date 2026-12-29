@@ -2,7 +2,7 @@ import SelmerRank.ConductorProduct
 import Mathlib.NumberTheory.Height.NumberField
 
 /-!
-H, prop:moment. Work with the relative number-field height, and keep the
+Work with the relative number-field height, and keep the
 finite set of primes with primitive minimum at least six. This set records
 the twist parity at each prime without choosing ideal class representatives.
 -/
@@ -118,7 +118,7 @@ theorem correctedHeight_one_le (E : IsoClass K) : 1 ≤ correctedHeight E :=
   one_le_mul_of_one_le_of_one_le (Height.one_le_mulHeight₁ _)
     (Finset.one_le_prod₀ fun v _ => one_le_pow₀ (primeNorm_one_le v))
 
-/-- The squarefree factor t of H prop:moment, represented by its support. -/
+/-- The squarefree twist factor represented by its support. -/
 def twistSupport (E : IsoClass K) : Finset (FinitePrime K) :=
   (minSupport E).filter fun v => 6 ≤ primitiveMin v E
 

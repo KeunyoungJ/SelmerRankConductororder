@@ -85,7 +85,7 @@ theorem weightAverage_eq_weighted_one (hS1 : ∀ E, selmerSize F 1 E = 1)
   unfold weightedSelmer weightAverage
   simp [hS1]
 
-/-- H, lem:balanced. Given the local test limits and the vanishing weighted
+/-- Given the local test limits and the vanishing weighted
 truncation error, all Selmer moments use the same matching mass. -/
 theorem balancedLimits_of_tests {I : Type} (W : ℝ → IsoClass K → ℝ)
     (U : I → ℝ → IsoClass K → ℝ) (k : I → ℝ)
@@ -141,7 +141,7 @@ theorem weightedError_le_bad
   rw [mul_comm (badWeight bad i X E)]
   exact mul_le_mul_of_nonneg_left (hpoint i X E hE) (by positivity)
 
-/-- For the truncation in lem:balanced, the discarded events have measure
+/-- The events discarded by truncation have measure
 tending to zero. Their weighted limits must hold with the actual S_m. -/
 theorem balancedLimits_of_bad_events (k e : I → ℝ)
     (hS1 : ∀ E, selmerSize F 1 E = 1)

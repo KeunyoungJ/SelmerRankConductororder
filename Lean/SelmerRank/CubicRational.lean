@@ -667,7 +667,7 @@ theorem normalize (v₀ : FinitePrime K) (hInv : FisherCubicDiscriminantInvarian
   obtain ⟨g,hg⟩ := TernaryCubic.algClosed_section v₀ hInv (baseChange ι f) _ _ he ha' hb'
   exact ⟨op (ProjGenLinGroup.mk g),by rw [cubicProjective_smul_mk]; exact hg⟩
 
-/-- H, Lemma rational-orbits, at level 3. This bound is uniform in
+/-- The rational orbit bound at level 3. This bound is uniform in
 the invariant pair and all restrictions imposed on the integral vectors.
 The initial transporter target is an integral member of the family. -/
 theorem count (hInv : ∀ v : FinitePrime K, FisherCubicDiscriminantInvariant v)

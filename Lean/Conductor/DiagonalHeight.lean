@@ -7,7 +7,7 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.NormNum
 import Mathlib.Tactic.Ring
 
-/-! Coordinate expressions for the exceptional height in v2 §2 (RP-300).
+/-! Coordinate expressions for the exceptional height.
 The ideal of the total diagonal and the three point ideals use primitive
 homogeneous coordinates at finite places and sup norms at infinity.
 The interpretation on the projective graph is a separate geometric step. -/
@@ -157,7 +157,7 @@ theorem markedNorm_lower {x : Fin n → ℚ} (hx : ∀ i, InChart (x i)) (b : Fi
   exact mul_le_mul (mul_le_mul h0 hi zero_le_one (hp.le.trans h0)) h1 (by norm_num)
     (mul_nonneg (hp.le.trans h0) (zero_le_one.trans hi))
 
-/-- The compact-chart comparison of v2 §2, with an explicit log 2 loss. -/
+/-- The compact-chart comparison with an explicit log 2 loss. -/
 theorem exceptionalHeight_lower {x : Fin n → ℚ} (hx : ∀ i, InChart (x i)) (a b : Fin n)
     (ha : ∀ i, (x a : ℝ) ≤ x i) (hb : ∀ i, (x i : ℝ) ≤ x b)
     (hab : (x a : ℝ) < x b) :

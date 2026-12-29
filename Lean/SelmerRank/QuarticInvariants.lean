@@ -54,7 +54,7 @@ theorem quartic_I_scale (t : R) (f : BinaryQuartic R) :
 theorem quartic_J_scale (t : R) (f : BinaryQuartic R) :
     (f.scaleCoeffs t).J = t^3*f.J := by unfold BinaryQuartic.scaleCoeffs BinaryQuartic.J; ring
 
-/-- Cleared-denominator form of the shift in H eq:shift. -/
+/-- The invariant shift with denominators cleared. -/
 theorem pointQuartic_shift (A B ξ η u e t x y : R)
     (hu : u*ξ=η) (he : e=u^2-ξ) (hη : η^2=ξ^3+A*ξ+B) :
     ξ * (pointQuartic A ξ η).eval (t*x+u*y) y =

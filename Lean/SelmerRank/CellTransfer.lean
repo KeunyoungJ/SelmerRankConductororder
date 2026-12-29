@@ -1,6 +1,6 @@
 import SelmerRank.MatchingLimit
 
-/-! H §§5–6. Lower counts on disjoint regular cells suffice. Neither
+/-! Lower counts on disjoint regular cells suffice. Neither
 uniformity in the cell nor an empirical estimate for its complement is
 required. The empirical sample can contain points outside every cell. -/
 
@@ -90,7 +90,7 @@ private theorem lower {u : IsoClass K → ℝ} {σ : ℝ}
   exact P.finite_lower hu hl s w hw W hW
     (fun i _ X hX E hE h' => (he i X hX E hE h').le) hs
 
-/-- H, eq:transfer for a test constant on each cell. Apply the same
+/-- Transfer for a test constant on each cell. Apply the same
 lower estimate to 1-W, using convergence of the total weight only. -/
 theorem transfer {u : IsoClass K → ℝ} {σ : ℝ}
     (hu : ∀ E, 0 ≤ u E) (hl : P.LowerCounts F h u σ)

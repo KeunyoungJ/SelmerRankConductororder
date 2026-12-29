@@ -259,7 +259,7 @@ theorem coeff_prod_le_height_rpow (E : ShortModel) :
     _ = _ := by rw [← Real.rpow_add' (Nat.cast_nonneg _) (by norm_num), show
       (1 / 3 : ℝ) + 1 / 2 = 5 / 6 by norm_num]
 
-/-- The height-to-conductor estimate following the integer divisibility in v2 §3. -/
+/-- The height-to-conductor estimate from the discriminant divisibility bound. -/
 theorem height_rpow_div_le (E : ShortModel) (hE : E.IsPrimitive)
     (hA : E.A ≠ 0) (hB : E.B ≠ 0) {N : ℕ} (hN : N ≠ 0)
     (hBad : ∀ p : ℕ, p.Prime → 5 ≤ p → (p : ℤ) ∣ E.F → p ∣ N)

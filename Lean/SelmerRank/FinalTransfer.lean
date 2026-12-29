@@ -10,8 +10,7 @@ namespace SelmerRank
 variable {K : Type} [Field K] [NumberField K] (F : Family K) (h : FiniteCutoffs F)
 
 /-- For each fixed subgroup, the local tests and weighted discarded events have
-explicit limiting values. These facts are obligations of cor:transfer and
-lem:balanced in the manuscript. -/
+explicit limiting values. -/
 theorem all_subgroup_limits
     (U : FiniteTwistGroup K → ℕ → ℝ → IsoClass K → ℝ)
     (bad : FiniteTwistGroup K → ℕ → ℝ → IsoClass K → Prop)

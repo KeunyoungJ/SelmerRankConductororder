@@ -21,7 +21,7 @@ variable {G X : Type} [Group G] [MulAction G X] [MeasurableSpace G]
     [MeasurableMul₂ G] [MeasurableInv G] (Γ : Subgroup G) [Countable Γ]
     (μ : Measure G) [SMulInvariantMeasure G G μ]
 
-/-- H cor:sieve-averaging for the actual integral quartic point and
+/-- Sieve averaging for the actual integral quartic point and
 orbit counting sets. The geometric inputs describe the archimedean
 embedding, representatives and fundamental domain of this lattice. -/
 theorem quartic_tail_average_bound (F W : Set G) (hF : IsFundamentalDomain Γ F μ)

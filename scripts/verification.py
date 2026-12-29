@@ -3,7 +3,6 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import shutil
 import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
@@ -18,18 +17,28 @@ def require(condition, message):
 
 DATA = ROOT / "Data/Statements"
 PIN = "25d68c071b4859f800ddbe07a3d51f37830104d2"
+FIELD_COUNT_PIN = "f6d16b6e7cfd3e5dcb9c4ae4ae05672bbcea7725"
 ENDPOINT_CHECKS = ROOT / "Lean/SelmerRankManuscriptChecks.lean"
 BRIDGES = (
     "CountingComparison", "ClosedPointApplication", "Atlas",
     "ShaEmbedding", "SAVBridge", "SAVProjective", "SAVWeierstrass",
     "SAVFiniteness", "ManuscriptGoals", "ShortFromVojta",
 )
-TARGETS = {
-    "selmer_mean_by_conductor": (24957, 2614),
-    "rank_bounds_with_sha_finiteness": (18325, 3069),
-    "relative_rank_orbit_conductor": (18148, 1809),
-    "short_rank_from_closed_point": (20360, 2796),
+TYPE_COUNTS = {
+    "selmer_mean_by_conductor": 2614,
+    "rank_bounds_with_sha_finiteness": 3069,
+    "relative_rank_orbit_conductor": 1809,
+    "short_rank_from_closed_point": 2796,
 }
+
+
+def copy_statement(source, target, expected):
+    # Git checkouts can convert LF to CRLF. Verify the canonical Git blob.
+    content = source.read_bytes().replace(b"\r\n", b"\n")
+    digest = hashlib.sha1(b"blob " + str(len(content)).encode() + b"\0" + content).hexdigest()
+    require(digest == expected, f"Unexpected source blob for {source}. Expected {expected}.")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(content)
 
 
 def source_tree(originals, destination):
@@ -38,16 +47,19 @@ def source_tree(originals, destination):
         modules.update(json.loads((DATA / f"{group}.json").read_text()))
     for name, (expected, _) in modules.items():
         relative = Path(name.replace(".", "/") + ".lean")
-        source = originals / relative
-        content = source.read_bytes()
-        digest = hashlib.sha1(b"blob " + str(len(content)).encode() + b"\0" + content).hexdigest()
-        require(digest == expected, f"Unexpected OpenAI source at {PIN}: {name}")
-        path = destination / relative
-        path.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, path)
+        copy_statement(originals / relative, destination / relative, expected)
     subprocess.run(["git", "apply", "--unidiff-zero", str(DATA / "vojta-4.36.patch")],
                    cwd=destination, check=True)
     return modules
+
+
+def check_field_count(source, destination):
+    module = "Statements.ClassGroupsAndFields"
+    copy_statement(source, destination / "Statements/ClassGroupsAndFields.lean", FIELD_COUNT_PIN)
+    compile_module(destination, module, destination)
+    log = compile_module(destination, "FieldCount", ROOT / "Design")
+    require(log.read_bytes() == (DATA / "FieldCount.log").read_bytes(),
+            f"Unexpected field count comparison output in {log}")
 
 
 def compile_module(destination, name, source_root):
@@ -66,6 +78,7 @@ def compile_module(destination, name, source_root):
     text = log.read_text()
     require("declaration uses `sorry`" not in text, f"Unverified declaration: {log}")
     print(name, flush=True)
+    return log
 
 
 def compile_statements(destination, modules):

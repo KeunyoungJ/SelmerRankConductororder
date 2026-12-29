@@ -8,8 +8,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 
 /-! Rational-point conclusion of (1.1) and the separate comparison needed
-on the diagonal blowup. Neither proposition is assumed as a Lean axiom.
-See v2 §2, eq:vojta and eq:diagonal. -/
+on the diagonal blowup. Neither proposition is assumed as a Lean axiom. -/
 
 @[expose] public noncomputable section
 

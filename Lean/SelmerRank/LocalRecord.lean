@@ -9,8 +9,7 @@ namespace SelmerRank
 
 variable {K : Type} [Field K] [NumberField K]
 
-/-- The recorded (discriminant order, conductor exponent) from H,
-eq:ar192-label. Outside the specified set only l≥2 is recorded. -/
+/-- The recorded pair of discriminant order and conductor exponent. Outside the specified set only l≥2 is recorded. -/
 def localRecord (hC : LocalConductorInput K) (S : Finset (FinitePrime K))
     (x : FiniteLocalSpace K) (v : FinitePrime K) : Option (ℕ × ℕ) :=
   let l := localNatOrder v (localDiscriminant v (x v))

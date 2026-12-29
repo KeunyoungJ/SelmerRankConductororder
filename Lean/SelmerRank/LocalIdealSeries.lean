@@ -149,7 +149,7 @@ theorem idealWeightedDensity_eq (hC : LocalConductorInput K) (s : ℝ) (I : Nonz
   rw [show idealPrimeMultiplicity I v-1+1 = idealPrimeMultiplicity I v by omega,
     weightedLocalDensity,← Real.rpow_natCast_mul (primeNorm_pos _).le,mul_comm s]
 
-/-- The coefficient series in H eq:series, indexed by actual nonzero integral ideals. -/
+/-- The coefficient series indexed by actual nonzero integral ideals. -/
 theorem idealLocalDensity_summable (hC : LocalConductorInput K) {s : ℝ} (hs : s < 1) :
     Summable (fun I : NonzeroIntegralIdeal K => (I.val.absNorm:ℝ)^s * idealLocalDensity hC I) := by
   exact ((weightedLocalList_summable hC hs).comp_injective idealExponentList_injective).congr

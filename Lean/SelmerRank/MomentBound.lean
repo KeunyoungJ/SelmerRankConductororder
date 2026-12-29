@@ -155,7 +155,7 @@ theorem ratio_height_le_marked (E : IsoClass K) :
   rw [← h]
   exact Height.mulHeight₁_mul_le _ _
 
-/-- H eq:momentlower with the same squarefree twist support. All constants
+/-- The lower moment bound with the same squarefree twist support. All constants
 are independent of the curve and of the cutoff. -/
 theorem WildExponents.height_ratio_bound (W : WildExponents K) :
     ∃ C : ℝ, 0 < C ∧ ∀ E : IsoClass K, regularClass E = true →

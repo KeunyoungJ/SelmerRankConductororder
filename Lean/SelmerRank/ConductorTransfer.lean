@@ -3,7 +3,7 @@ import SelmerRank.LocalInertia
 import Mathlib.AlgebraicGeometry.EllipticCurve.Reduction
 
 /-!
-Checked endpoints for H Theorem 1.1. All local comparisons, the geometric
+Conductor-ordered Selmer averages. All local comparisons, the geometric
 and inertia assertions, both summability statements and the central counts
 remain explicit. The root-number parameter is unused in the mean.
 -/

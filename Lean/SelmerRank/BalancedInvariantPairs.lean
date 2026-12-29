@@ -12,7 +12,7 @@ namespace SelmerRank
 variable {K : Type} [Field K] [NumberField K]
 
 /-- Height bounds at every infinite place, using the same unweighted
-archimedean height as the annulus in H prop:ar189. -/
+archimedean height as the annulus used in the small bad-ideal estimate. -/
 def BalancedPair (E : IsoClass K) (I : NonzeroIntegralIdeal K) (c₁ c₂ T : ℝ) :=
   {p : Pair K // pairClass p=E ∧ contentIdeal p=(I.val:NFFractionalIdeal K) ∧
     ∀ v : InfinitePlace K, c₁*T≤archLocalHeight p v ∧ archLocalHeight p v≤c₂*T}

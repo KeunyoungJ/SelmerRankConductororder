@@ -4,7 +4,7 @@ public import Conductor.SectionHeight
 import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
-/-! The three marked directions and the diagonal direction in v2 §2.
+/-! The three marked directions and the diagonal direction.
 The indices on the diagonal include the identically zero entries i = j. -/
 
 @[expose] public noncomputable section

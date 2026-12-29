@@ -32,7 +32,7 @@ theorem primeNorm_sq_le_additiveProduct {A : Finset (FinitePrime K)} {v : Finite
   apply le_of_eq
   exact Finset.prod_congr rfl fun w _ => max_eq_left (one_le_pow₀ (primeNorm_one_le w))
 
-/-- Product estimate used in H, lem:sup. T is the finite tame ramified
+/-- Product estimate for the missing twists. T is the finite tame ramified
 support, A the finite additive support, and w the combined wild cost.
 At a tame additive prime the cost is at least q⁻², and at every other
 tame ramified prime it is at least q. Only one large such prime is needed. -/
@@ -100,7 +100,7 @@ theorem large_nonadditive_cost
 
 variable (F : Family K) (h : FiniteCutoffs F)
 
-/-- The local conductor data needed in H, lem:twist-cost and lem:sup.
+/-- The local conductor data for bounding the cost of twisting.
 The exponent function, reduction type and finite ramified support must
 be constructed from the actual local elliptic curves. -/
 structure TwistConductorData where
@@ -142,7 +142,7 @@ theorem large_prime_cost (D : TwistConductorData F) (E : IsoClass K) (d : Kˣ)
   · simp only [hAu,ite_false] at hl ⊢
     simpa using zpow_le_zpow_right₀ (primeNorm_one_le u) hl
 
-/-- H, lem:sup: the missing-twist event outside the two axes is contained
+/-- The missing-twist event outside the two axes is contained
 in the small-conductor event. The bound is valid for every fixed Y ≥ 1. -/
 theorem outsideSubgroupEvent_imp_small_conductor
     (D : TwistConductorData F) (hfin : SquareSelmerFiniteness K)

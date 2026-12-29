@@ -54,7 +54,7 @@ structure MatchingData where
   tail : ∀ ε : ℝ, 0 < ε → ∃ Γ, ∀ᶠ X in atTop,
     matched F h X ≤ weightAverage F h (subgroupWeight F h Γ) X + ε
 
-/-- H, lem:sup, isolated from every nontrivial Selmer average. -/
+/-- Supply positivity and a tail bound for passage from finite subgroups to full twist orbits. -/
 def matchingData_of_local_distribution
     (κ : FiniteTwistGroup K → ℝ)
     (hb : ∀ Γ, Tendsto (weightAverage F h (subgroupWeight F h Γ)) atTop (𝓝 (κ Γ)))
@@ -92,7 +92,7 @@ theorem matching_positive_limit (M : MatchingData F h) (hne : Populated F h) :
     M.positive (fun Γ => Eventually.of_forall (partitionWeight_le_matched F h (twistPartition Γ.val)))
     M.tail
 
-/-- Candidate 2 consumes only the unweighted matching law, the two
+/-- The rank bound with absolute parity uses the unweighted matching law, the two
 5-Selmer averages and the pointwise rank/parity conditions. -/
 theorem rankGoal_of_five_limits (M : MatchingData F h) (hne : Populated F h)
     (hq : Tendsto (selmerAverage F h 5) atTop (𝓝 6))
@@ -104,7 +104,7 @@ theorem rankGoal_of_five_limits (M : MatchingData F h) (hne : Populated F h)
     M.κ hne hq hs M.limit ht M.positive M.tail
     (fun Γ => absolute_relativeParity F Γ.val hp)
 
-/-- Candidate 3 uses the mixed 4-minus-2 moment directly, together with
+/-- The rank bound without Sha finiteness uses the mixed 4-minus-2 moment, together with
 the 5-Selmer moments and the two corank parity conditions. -/
 theorem rankWithoutShaGoal_of_mixed_limits
     (M : MatchingData F h) (hne : Populated F h)

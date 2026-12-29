@@ -144,7 +144,7 @@ theorem quartic_smallBadTailOrbits_count (hC : LocalConductorInput K)
       ring
 
 
-/-- H prop:ar189, the orbit-count part. This bound concerns genuinely
+/-- This orbit count concerns genuinely
 distinct projective integral orbits even before solubility or exact
 Selmer order is imposed. -/
 theorem quartic_smallBadTailOrbits_powerSaving

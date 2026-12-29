@@ -4,7 +4,7 @@ public import Conductor.GraphBig
 public import Conductor.GraphRationalPoint
 import Mathlib.Tactic.Ring
 
-/-! v2 §2, eq:vojta. Translate the arithmetic interface into a statement
+/-! Translate the arithmetic interface into a statement
 about the specified projective heights, scheme points and reductions.
 This file does not postulate the inequality. -/
 

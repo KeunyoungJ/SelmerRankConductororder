@@ -290,7 +290,7 @@ theorem divisionPoint_of_geometric_multiplication (h : GeometricMultiplicationIn
     (E : IsoClass K) {m : ℕ} (hm : 0 < m) : DivisionPointInput (shortCurve E.out) m :=
   fun P => (h E m hm).1 (rationalPointMap _ P)
 
-/-- H, lem:field, on the explicit Selmer classes. The remaining local
+/-- The field count for the explicit Selmer classes. The remaining local
 arithmetic input says the cocycle fields ramify only at primes dividing
 m times the absolute discriminant of K times the conductor norm.
 The finite encoding itself has now been proved. -/

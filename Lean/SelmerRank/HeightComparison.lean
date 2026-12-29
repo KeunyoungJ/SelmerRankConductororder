@@ -93,7 +93,7 @@ theorem ratio_height_eq (p : Pair K) :
   exact congrArg (fun f : FinitePrime K → ℝ => ∏ᶠ v, f v)
     (funext (finitePlace_pair_max p))
 
-/-- H eq:height on any short pair representing the class, including axes.
+/-- The height comparison for any short pair representing the class, including the axes.
 The content contribution is the norm of the fractional ideal to power -12. -/
 theorem correctedHeight_eq_orders (p : Pair K) :
     correctedHeight (Quotient.mk (scale K 2) p) = archHeight p *

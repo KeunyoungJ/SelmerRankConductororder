@@ -17,7 +17,7 @@ theorem spacingAlpha_pos {n m : ℕ} (hm : m < n) : 0 < spacingAlpha n m := by
   have h : (m:ℝ) < n := by exact_mod_cast hm
   exact div_pos ((Nat.cast_nonneg m).trans_lt h) (sub_pos.mpr h)
 
-/-- The particular inequality H eq:lambda on the four finite-place charts.
+/-- The spacing inequality on the four finite-place charts.
 The manuscript takes m=1 and the coefficient of the local log distance
 is n-m. The graph with just the marked boundary gives m=2. Its derivation from
 the double blowup and the general Vojta inequality is a separate obligation. -/

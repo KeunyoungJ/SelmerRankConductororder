@@ -9,7 +9,7 @@ namespace SelmerRank
 
 variable {K : Type} [Field K] [NumberField K]
 
-/-- The weight in H eq:wseries. Values at the two excluded marked points
+/-- The weight in the marked series. Values at the two excluded marked points
 are zero, so the sum is indexed by all K. -/
 def markedSeriesWeight (τ s : ℝ) (u : K) : ℝ :=
   if u ≠ 0 ∧ u ≠ 1 then Height.mulHeight₁ u ^ (s-2*s*τ) / markedRadical u ^ s else 0

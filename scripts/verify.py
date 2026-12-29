@@ -1,4 +1,4 @@
-"""Verify the source hashes and endpoint logs and reproduce its statement bridges."""
+"""Check the archived verification record or rerun Lean checks against a built library."""
 import argparse
 import hashlib
 import os
@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 
 from verification import (
-    ALLOWED_AXIOMS, ENDPOINT_CHECKS, BRIDGES, ROOT, TARGETS, check_axioms,
+    ALLOWED_AXIOMS, BRIDGES, ENDPOINT_CHECKS, PIN, ROOT, TYPE_COUNTS, check_axioms, check_field_count,
     compile_module, compile_statements, require, source_tree,
 )
 
@@ -30,7 +30,7 @@ def closure(dependency_log):
         rows = re.findall(r"^" + re.escape(root) + r" \| (proof|type) \| (\S+) \| (\S+)$", text, re.M)
         require(len(rows) == int(size) == len({name for _, _, name in rows}), root)
         require(sum(kind == "type" for kind, _, _ in rows) == int(types), root)
-        require(int(types) == TARGETS[root.split(".")[-1]][1], "Type closure changed")
+        require(int(types) == TYPE_COUNTS[root.split(".")[-1]], "Type closure changed")
         result[root] = {name: (kind, module) for kind, module, name in rows}
     return result
 
@@ -54,10 +54,12 @@ def endpoints(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, help="Unpatched OpenAI/math lean/ directory")
+    parser.add_argument("--source", type=Path, help=f"OpenAI/math lean/ directory at {PIN}")
     parser.add_argument("--output", type=Path, help="New statement and bridge directory")
+    parser.add_argument("--field-count", type=Path, help="Pinned ClassGroupsAndFields.lean source file")
     args = parser.parse_args()
-    require(bool(args.output) == bool(args.source), "Supply both --source and --output")
+    if bool(args.output) != bool(args.source) or (args.field_count and not args.source):
+        parser.error("Supply --source and --output together. --field-count requires both.")
     entries = [line.split(maxsplit=1) for line in MANIFEST.read_text().splitlines()]
     names = {name for _, name in entries}
     require(len(names) == len(entries), "Duplicate manifest entry")
@@ -66,13 +68,18 @@ def main():
     for digest, name in entries:
         require(hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == digest, name)
     print(f"{len(entries)} hashes match.")
-    check_axioms(DATA / "Final-axioms.log")
     if not args.source:
+        print("Checking archived Lean output.")
+        check_axioms(DATA / "Final-axioms.log")
         endpoints(DATA / "Final-dependencies.log")
         return
+    require(os.environ.get("LEAN_PATH"), "Run the live checks with lake env after building SelmerRank.")
     destination = args.output.resolve()
     destination.mkdir(parents=True, exist_ok=False)
     os.environ["LEAN_PATH"] = str(destination) + os.pathsep + os.environ["LEAN_PATH"]
+    check_axioms(compile_module(destination, "SelmerRankChecks", ROOT / "Lean"))
+    if args.field_count:
+        check_field_count(args.field_count.resolve(), destination)
     compile_statements(destination, source_tree(args.source.resolve(), destination))
     for bridge in BRIDGES:
         compile_module(destination, "SelmerRankManuscript." + bridge, ROOT / "Lean")

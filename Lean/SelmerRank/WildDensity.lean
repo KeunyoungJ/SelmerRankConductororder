@@ -100,7 +100,7 @@ theorem primitive_high_form_B (v : FinitePrime K) (p : LocalIntegers v × LocalI
 
 /-- The primitive discriminant tail at every finite place is bounded by
 a geometric tail with a place-dependent constant. For wild places this
-is the density estimate used in H eq:mu. -/
+is the bound on the local density. -/
 theorem primitiveDiscTail_mass (v : FinitePrime K) (j : ℕ) :
     (localPairHaar v).real (primitiveDiscTail v j) ≤
       2 * primeNorm v^(wildDensityLoss v) / primeNorm v^j := by

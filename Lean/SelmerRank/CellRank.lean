@@ -23,7 +23,7 @@ variable {K : Type} [Field K] [NumberField K] {hC : LocalConductorInput K}
     (ht : Tendsto (selmerAverage (rootFamily R) h 5) atTop (𝓝 6))
 
 include hne h1 hp hMW hG hfin ht in
-/-- H Theorem 1.2. Absolute algebraic rank parity is a separate obligation. -/
+/-- Rank bounds with absolute parity. Absolute algebraic rank parity is a separate obligation. -/
 theorem rank_of_cells
     (h5 : ∀ G, (Q G).LowerCounts (rootFamily R) h (selmerSize (rootFamily R) 5) 6)
     (hpar : ∀ E, rootNegative R E = decide (classRank K E % 2 = 1)) :
@@ -34,7 +34,7 @@ theorem rank_of_cells
   exact fun G => (Q G).weighted (fun _ => by positivity) (h5 G) ht
 
 include hne h1 hp hMW hG hfin ht in
-/-- S Theorem 1.3. For the totally real branch take the 5-corank itself.
+/-- Rank bounds without Sha finiteness. For the totally real branch take the 5-corank itself.
 Only the factors at 2,4 and a lower bound at 5 are needed. -/
 theorem rankWithoutSha_of_cells
     (hDavg : Tendsto (avg (rootFamily R) h

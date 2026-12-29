@@ -11,7 +11,7 @@ group are injective chart domains once the depth is at least v(3)+1.
 The image of each cell in coefficient space is exactly its group action.
 The compact coefficient space lets us compare all fibers near one invariant
 pair using the multiplicity on the central fiber and the local constancy of
-weights. Summing gives the finite-place cubic pushforward of lem:pushforward,
+weights. Summing gives the finite-place cubic pushforward,
 with the original content restriction and no exclusion at primes over 2 or 3.
 -/
 

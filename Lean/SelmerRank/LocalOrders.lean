@@ -170,7 +170,7 @@ theorem primitiveOrders_cofinite (E : IsoClass K) :
       ordPrime K v (shortCurve p).Δ' - 12 * contentOrder v p = 0
     simp [contentOrder, weightedOrder, ha, hb, hd]
 
-/-- The valuation rule to compare with H eq:tame at v ∤ 6. -/
+/-- The valuation rule at places of residue characteristic greater than three. -/
 def tameFormula (v : FinitePrime K) (E : IsoClass K) : ℕ :=
   if primitiveMin v E = 0 then (if primitiveDisc v E = 0 then 0 else 1) else 2
 

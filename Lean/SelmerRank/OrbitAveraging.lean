@@ -12,7 +12,7 @@ open scoped Classical ENNReal Pointwise
 
 namespace SelmerRank
 
-/-- H lem:ar193: finite stabilizer mass on the quotient of the local
+/-- Finite stabilizer mass on the quotient of the local
 coset tuple by the rational stabilizer. -/
 theorem finiteOrbit_stabilizer_mass (G J : Type) [Group G] [MulAction G J]
     [Finite G] [Finite J] :

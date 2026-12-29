@@ -4,7 +4,7 @@ import Mathlib.RingTheory.Valuation.RamificationGroup
 import Mathlib.NumberTheory.NumberField.Discriminant.Different
 
 /-!
-H, lem:field. Separate the local division-fiber assertion and the local-to-global
+Separate the local division-fiber assertion and the local-to-global
 inertia criterion from the cocycle, ideal and discriminant arguments.
 See `actualDivisionFiberCondition` and `localInertiaCriterion_of_restriction`.
 -/

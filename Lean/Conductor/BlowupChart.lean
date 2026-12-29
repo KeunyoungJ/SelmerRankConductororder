@@ -5,7 +5,7 @@ public import Mathlib.LinearAlgebra.Matrix.Block
 public import Mathlib.RingTheory.Ideal.Span
 import Mathlib.Tactic.Ring
 
-/-! Integral chart identities for the two blowups in v2 §2.
+/-! Integral chart identities for the two blowups.
 The normal coordinates are numbered with the pivot first. Coordinates
 along the centre are unchanged. -/
 

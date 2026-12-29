@@ -85,7 +85,7 @@ theorem weightedLocalProbability_support (hC : LocalConductorInput K) (hS : Loca
     simp [localQuotientTail]
   rw [he,localWeightedProbability,Measure.smul_apply,weightedLocalMeasure_support hC hS s v,smul_zero]
 
-/-- The actual finite-place factor of H eq:law, after normalization. -/
+/-- The normalized finite-place factor. -/
 def finiteProductLaw (hC : LocalConductorInput K) (s : ℝ) :
     Measure ((v : FinitePrime K) → LocalIntegers v × LocalIntegers v) :=
   Measure.infinitePi (localWeightedProbability hC s)

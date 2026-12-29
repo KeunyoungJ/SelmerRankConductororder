@@ -10,7 +10,7 @@ namespace SelmerRank
 variable {K : Type} [Field K] [NumberField K]
 
 /-- Actual geometric multiplication at each of the levels 1 through 5
-now supplies the finite coding and the torsion cardinal used in H, lem:field. -/
+now supplies the finite coding and the torsion cardinal used in the field count. -/
 theorem actualIndividualSelmer_bound_of_local_inertia (W : WildExponents K)
     (negative : IsoClass K → Bool) (C : ℕ → ℕ → ℕ) (hf : FieldCountInput C)
     (hF : DivisionFiberCondition W) (hI : LocalInertiaCriterion K) (m : ℕ) (hm : 1≤m) (hm5 : m≤5) :

@@ -21,7 +21,7 @@ Selmer 평균의 `negative`는 평균 계산에 쓰이지 않는다. Rank 정리
 
 Selmer 평균과 absolute rank의 증명은 $n-2$를 쓰는 spacing과 fixed extension의 추정을 이용한다. Vojta inequality에서는 하나의 $v_0$를 고정하고 각 $n\ge 3$과 rational $\tau>0$에 대해 모든 section에 공통인 $Z,C$를 먼저 고른다. Closed-point 경로에서는 [section_count_bound](../Lean/SelmerRank/AllSections.lean#L49)로 제외한 prime의 기여 $\log N v_0$를 상수에 흡수한다. 두 경로의 $n-1$ spacing은 [full_spacing](../Lean/SelmerRank/HigherVKSpacing.lean#L81)과 [chart_diagonal_of_VK](../Lean/SelmerRank/HigherVKSpacing.lean#L124)의 `ChartDiagonalInput K 1`에서 얻는다. Relative parity에 필요한 marked series의 상계와 Selmer 평균에 쓰는 고정 extension의 결과는 [markedSeriesConvergence_of_fixedExtension](../Lean/SelmerRank/FixedFieldVojta.lean#L109)에서 연결된다. 두 버전의 cylinder limit은 [FixedCylinderLimit](../Lean/SelmerRank/FixedCylinderLimit.lean#L14)과 [HigherSeriesCells](../Lean/SelmerRank/HigherSeriesCells.lean#L65)에서 함께 볼 수 있다.
 
-[보조 결과의 타입과 공리](../Data/Verification/Final-Corollaries.log)에는 `equationClassEquiv`, `average_lt_one`, `average_lt_baseline`이 있다. 이 셋은 네 정리의 의존성 집계와 별도로 검사했다. Sha finiteness를 쓰는 rank bound에서 평균 rank가 1보다 작다는 결론에는 $B_K>1/6$이 필요하다. S에서는 $B_K>0$으로 $21/20$보다 작은 상계를 얻는다.
+[보조 결과의 타입과 공리](../Data/Verification/Final-Corollaries.log)에는 `equationClassEquiv`, `average_lt_one`, `average_lt_baseline`이 있다. 이 셋은 네 정리의 의존성 집계와 별도로 검사했다. Sha finiteness를 쓰는 rank bound에서 평균 rank가 1보다 작다는 결론에는 $B_K>1/6$이 필요하다. Sha finiteness 없는 rank bound에서는 $B_K>0$으로 $21/20$보다 작은 상계를 얻는다.
 
 ## 중간 모듈의 전제가 충족되는 위치
 

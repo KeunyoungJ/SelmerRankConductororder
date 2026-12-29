@@ -3,7 +3,7 @@ module
 public import Conductor.VojtaInput
 import Mathlib.Tactic.NormNum
 
-/-! v2 §2, eq:vojta. Verify the input of the rational-point case
+/-! Verify the input of the rational-point case
 of Theorem A on the closed graph and apply it to the integral sections.
 The only external assumption here is Diagonal.OpenAITheoremA. -/
 

@@ -66,7 +66,7 @@ theorem ratioBit_local (H : HilbertInput K) (E : IsoClass K) (d : Kˣ) (v : Fini
     rw [(actualUnramifiedTwist R E d v hu).2,finiteHilbert_unramified H v d (shortCurve E.out).Δ' hu,
       ← add_mul,discOrder_bit,quotientCharacterBit,ite_eq_right hv,ite_eq_right hv,zero_add]
 
-/-- H eq:orbit-ratio, in additive Z/2 notation. The last term has finite
+/-- The twisted root-number ratio in additive Z/2 notation. The last term has finite
 support controlled by the actual discriminant/conductor quotient ideal. -/
 theorem globalRootRatio (H : HilbertInput K) (E : IsoClass K) (d : Kˣ) :
     globalRootBit R (twist (squareClass d) E) + globalRootBit R E =

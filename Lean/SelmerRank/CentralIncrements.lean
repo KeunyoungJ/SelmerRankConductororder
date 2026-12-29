@@ -1,7 +1,7 @@
 import SelmerRank.ActualMean
 import SelmerRank.TwistCells
 
-/-! H, lem:central. The denominator, the three prime increments and
+/-! The denominator, the three prime increments and
 S₄-S₂ may be counted separately. No identification with exact order
 four on the rational 2-torsion locus is made here. -/
 

@@ -3,7 +3,7 @@ module
 public import Conductor.GraphReduction
 import Mathlib.Tactic.Ring
 
-/-! The concrete comparison for v2 §2. The three height combinations
+/-! The three height combinations
 are written in the ambient projective factors. Verifying that they
 represent K, D and a big L on a smooth SNC pair is a separate requirement
 for applying Theorem A. -/

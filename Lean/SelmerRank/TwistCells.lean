@@ -2,7 +2,7 @@ import SelmerRank.CellTransfer
 import SelmerRank.ClassTwistFlags
 import SelmerRank.PowerSelmerFinite
 
-/-! H, lem:balanced and lem:sup. The index can retain the whole finite
+/-! The index can retain the whole finite
 record. It need not have a finite range. -/
 
 set_option autoImplicit false
