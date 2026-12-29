@@ -16,14 +16,14 @@ All four declarations belong to `SelmerRank.HigherRecord`.
 The results include finiteness at every cutoff and eventual nonemptiness. Write $\mathbb E_X$ and $\mathbb P_X$ for the uniform mean and proportion on $\mathcal E_K(X)$. The Selmer theorem gives finite Selmer groups at levels 2 through 5 and, for some common $\delta_K>0$, the estimate
 
 $$
-\mathbb E_X\bigl(\#\operatorname{Sel}_2,\#\operatorname{Sel}_3,\#\operatorname{Sel}_4,\#\operatorname{Sel}_5\bigr)
+\mathbb E_X\bigl(|\mathrm{Sel}_2|,|\mathrm{Sel}_3|,|\mathrm{Sel}_4|,|\mathrm{Sel}_5|\bigr)
 =(3,4,7,6)+O_K(X^{-\delta_K}).
 $$
 
 For each quadratic twist orbit $j$, let $n_{j,+}(X)$ and $n_{j,-}(X)$ count classes in the sample with the two root numbers. The rank theorems prove that the fraction of classes in matched pairs has the positive limit
 
 $$
-B_K=\lim_{X\to\infty}\frac{\sum_j 2\min(n_{j,+}(X),n_{j,-}(X))}{\#\mathcal E_K(X)}>0.
+B_K=\lim_{X\to\infty}\frac{\sum_j 2\min(n_{j,+}(X),n_{j,-}(X))}{|\mathcal E_K(X)|}>0.
 $$
 
 Let $r$ denote the algebraic rank over $K$. The rank bounds with Sha finiteness are
