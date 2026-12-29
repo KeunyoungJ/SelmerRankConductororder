@@ -1,0 +1,482 @@
+{
+  "OAI.NumberTheory.Vojta.Geometry.Counting.Discriminant": [
+    "ab1a112ef81aeb81db87ed9fa97657f35d858337",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Point.Local",
+      "OAI.NumberTheory.Transcendence.Arith.Place.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Point.Local": [
+    "0ced34f272730bdd511b5613a0db290bc28790cb",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Point.Basic",
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Arith.Place.Defs": [
+    "13b300a8dac697f6e44cae0fdbbcff8b9df3fd42",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Point.Basic": [
+    "9ee88b2b63370731cf0d43fa179812d69e3e8ef8",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk": [
+    "c4ffa35939579ff572e07b39cf78c485173edecd",
+    []
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Height.ClosedPointBound": [
+    "2e82d5ce57805228e2e5a1b5f1134cfafddd02f4",
+    [
+      "OAI.NumberTheory.Vojta.Geometry.LineBundle.Positivity",
+      "OAI.NumberTheory.Vojta.Geometry.Logarithmic.CanonicalBundle",
+      "OAI.NumberTheory.Vojta.Geometry.Height.WeilHeight",
+      "OAI.NumberTheory.Vojta.Geometry.Counting.Discriminant"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.LineBundle.Positivity": [
+    "248f9d3e19c48b5ded49850d9469307d25094530",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Ample",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Projective",
+      "OAI.NumberTheory.Transcendence.Geo.Point.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Logarithmic.CanonicalBundle": [
+    "06c96680ae98f0662d021131e8a3c52ff169b5bf",
+    [
+      "OAI.NumberTheory.Vojta.Geometry.Logarithmic.NormalCrossings",
+      "OAI.NumberTheory.Vojta.Geometry.Logarithmic.BoundaryLine",
+      "OAI.NumberTheory.Vojta.Geometry.Logarithmic.DeterminantLine",
+      "OAI.NumberTheory.Transcendence.Geo.Log.LogSch",
+      "OAI.NumberTheory.Transcendence.Geo.Log.FormsSh"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Height.WeilHeight": [
+    "79e3620aba4fe85b1ef6c52ed38286d8e37e021d",
+    [
+      "OAI.NumberTheory.Transcendence.Arith.Place.Defs",
+      "OAI.NumberTheory.Transcendence.Geo.Point.Local",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.LineScheme"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Ample": [
+    "1e2d5738b5f2a65af7b7086c34825434402f5837",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Tautological",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.BaseChange"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Projective": [
+    "f133e0237483d80b95ff6449662d0bcb3f702747",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.BaseChange",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Segre"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Logarithmic.NormalCrossings": [
+    "fb183547bfaecd747349eacb2040930961eabe26",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Smooth.SNCDefs"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Logarithmic.BoundaryLine": [
+    "234c11b8793958bb77c989c114deaa83f5f4f092",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Ideal.Defs",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.LineScheme"
+    ]
+  ],
+  "OAI.NumberTheory.Vojta.Geometry.Logarithmic.DeterminantLine": [
+    "18d6c25f0f97be020aceebdb709068dd0b19c138",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Exterior",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.VB",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.LineScheme"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.LogSch": [
+    "ed052a4cdbaca12cfaa4e030221636c11567a6b9",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.AssocSh",
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Sheaf"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.FormsSh": [
+    "1da2c6ed72d466cdb23a9b4bcb10868a80e5a162",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Forms",
+      "OAI.NumberTheory.Transcendence.Geo.Log.DiffSh",
+      "OAI.NumberTheory.Transcendence.Deep.CDGASh.Defs",
+      "OAI.NumberTheory.Transcendence.Deep.CDGASh.Coalgebra"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.LineScheme": [
+    "071da9dd35b7a92f2df9d56291f53db9628dd7a7",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.LinePull",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.UnitOpen",
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Sheaf"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Tautological": [
+    "b64d63ba5f006029d2f81a3ab4151636527acd63",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Chart",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.LineScheme"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.BaseChange": [
+    "3f1e3016b13b98d9fa4f95759794f0457fc56b85",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Segre": [
+    "7bdb8aaec36af5772c79c2901ec9ee3a69f6be9a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Tautological"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Smooth.SNCDefs": [
+    "dd5e0dc006c1521cfaa85b5b5171f723fb4d155a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Ideal.Defs",
+      "OAI.NumberTheory.Transcendence.Geo.Smooth.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Ideal.Defs": [
+    "17e128c12c522792c1548e4f8ae70b1aad343d97",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Exterior": [
+    "74383ada2279fbcef6f07ede18acd6d15211e11c",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Multi",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Generates",
+      "OAI.NumberTheory.Transcendence.Geo.Wedge.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.VB": [
+    "e112440689a0266d96cd6106ba7442b6dc43bd7a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.Finite",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.TopAlgebra"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.AssocSh": [
+    "a3a8cac4d166cdbf9d30a0ae2972b1730fe6e025",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.PrelogSh",
+      "OAI.NumberTheory.Transcendence.Geo.Log.Assoc",
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Scheme.Sheaf": [
+    "d878e190be8f1e310d70918526aa9b850567a173",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.TopMap",
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.Forms": [
+    "e0d0ecfd5a0ebedeb69495cbdbb1747a5535623d",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Diff",
+      "OAI.NumberTheory.Transcendence.Deep.CDGA.Exterior",
+      "OAI.NumberTheory.Transcendence.Deep.CDGA.Eps"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.DiffSh": [
+    "8e6ebd6955f64628eeec2186445ffdcdca99abc7",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Diff",
+      "OAI.NumberTheory.Transcendence.Geo.Log.PrelogSh",
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Finite"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.CDGASh.Defs": [
+    "23037b67561b8e72cc715850441bfef76dc3a7e6",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.CDGA.Basic",
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Finite",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Map"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.CDGASh.Coalgebra": [
+    "efb6a095647d6ee3488196d71e4f03facbf7505f",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.CDGASh.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.LinePull": [
+    "4ba12ec339ebfea2b3d9fa77978c83fcbafaf55a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Line",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.TopMap"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.UnitOpen": [
+    "971e15e70e7fe2043fcb603978007de145e495ff",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Chart": [
+    "fee44f394a261f9072f409804a0bc795ea969ed9",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Proj.Defs",
+      "OAI.NumberTheory.Transcendence.Geo.Proj.AppLE"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Defs": [
+    "7bf56e18f4193223b49bba445f3c0246e44981cf",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Smooth.Defs": [
+    "3e6fb0ddbefce786203de183dbc245e910ccad61",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Scheme.Stalk",
+      "OAI.NumberTheory.Transcendence.Geo.Smooth.RingDefs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Multi": [
+    "7f1302e28205fadd79e6e3c82278b4080fed3357",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Pi",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Coact",
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Finite"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Generates": [
+    "da55ebb3bcc373aa107a642d19466056844236b4",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Tensor",
+      "OAI.NumberTheory.Transcendence.Deep.Lisse.Near"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Wedge.Basic": [
+    "bc436f50e357844756751439c7e954ef41985b02",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.QC.Finite": [
+    "85d9f85375de01148132731150d6d77c485b7f70",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.Free",
+      "OAI.NumberTheory.Transcendence.Geo.QC.BaseChangeExact"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.TopAlgebra": [
+    "5f412e995f2180c4261139ecc92f5c1405e8336a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Generates",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Multi",
+      "OAI.NumberTheory.Transcendence.Geo.QC.Free"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.PrelogSh": [
+    "a84ac35265319b578b61abb0de7af5341366ed43",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Prelog",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Map"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.Assoc": [
+    "a3e0cf93e8e3bd8344e10300545fb8dc93578900",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Prelog"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Comonad.Geom": [
+    "dd9a18cbc7118f11feaf99abf9fe2c6311484067",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Algebra",
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.TopMap": [
+    "1bbaf290b3c2e70bfbfc3bd000c18caa2f4fbb42",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Top",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Map"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.Diff": [
+    "40edf0982864d4ffdc8334d049fede0b6ef451c9",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.Prelog"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.CDGA.Exterior": [
+    "ff2051757c8e16ec50716dc89bd6ba905579ebfa",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.CDGA.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.CDGA.Eps": [
+    "2d5b2de8f40d2cea598dd81306902b98a35fee91",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.CDGA.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Comonad.Finite": [
+    "8fd71224687b9e7e8979777c4c0adcb977a8e922",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.CDGA.Basic": [
+    "35a25990c7958b42a3d4950951a2634686a24c92",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Map": [
+    "a02727f1ad6bf9a9d452ec3e73f256d4e1f85a47",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Sections",
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.Line": [
+    "e5b687bb5bfae3a912108c711067cc4dc99a5d77",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Top"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Proj.AppLE": [
+    "8658bf2fb5c511c6ca820228618ee6fd7d9fa7d3",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Smooth.RingDefs": [
+    "c53c4818daf86b55672bf2ae98f07016f4720684",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Pi": [
+    "df5a4d7d06ec33e486052495b3bcb5ac8fa60f74",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Map",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Fallback",
+      "OAI.NumberTheory.Transcendence.Deep.Lisse.Near"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Coact": [
+    "9aec61659d717fcd917535ecbb2994bdff3b28a9",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Log.AssocSh"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Tensor": [
+    "a4b0a295cf145a5a46efc227bb96366c5f651a16",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Coact",
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Fallback",
+      "OAI.NumberTheory.Transcendence.Deep.Lisse.Near"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Lisse.Near": [
+    "20da70904d7cbe6edcf098b1710fbfdd04e94efc",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.QC.Free": [
+    "3c5f05934a0df8c84f39ff7e1ee0723fd5b04088",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.QC.BaseChangeExact": [
+    "78e290518650cbf1932fa5d689cdb7f8a255eb15",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.QC.BaseChange"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Log.Prelog": [
+    "529d38e6439077d060b4fa4c9f52f230870b9bc8",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Comonad.Algebra": [
+    "534e1aa324a21da53a971fe7a190932b1041776b",
+    [
+      "OAI.NumberTheory.Transcendence.Deep.Comonad.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Topos.Geom": [
+    "e029164317f610afcdec47576367a530b5184bf5",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Top": [
+    "c39417c8402f2489637918d41941dbc520a3ee6f",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Sections",
+      "OAI.NumberTheory.Transcendence.Geo.TopSite.Local"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Sections": [
+    "be11adbb62900835ff240d436d2d57272808a5bc",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Defs",
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Fallback": [
+    "fcd1498bf4aeb1e16bde6e078eccf5f36a0e1e2a",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Sections"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.QC.Defs": [
+    "89cd6126106592220821e9169be7fde89f2f8972",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.ModSh.Top"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.QC.BaseChange": [
+    "ff14e45ec9b414f9261ff7afc1df80c341546bbd",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Deep.Comonad.Basic": [
+    "0d3b33f3a5ad8808bb94f62ec1b754f6a40a97ca",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Topos.Basic": [
+    "b9e83a7f48a5accc6ffcfe47455de5adc5fb4893",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.TopSite.Local": [
+    "335f7ad5d20543112c57c1da6cc68fafb61688ee",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.TopSite.Reg",
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Geom"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.ModSh.Defs": [
+    "5a539c2d356c1dd04fa28979f6654bbc679509db",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Defs"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.Topos.Defs": [
+    "27dc4345ade3d20f78575a8c116e41f6b5d48fa1",
+    []
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.TopSite.Reg": [
+    "c1e363b9bbe1c1eea6ccef2ae3dbf32b921ab105",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.TopSite.Basic"
+    ]
+  ],
+  "OAI.NumberTheory.Transcendence.Geo.TopSite.Basic": [
+    "0fb6819525fdff2a53147dfd3e6b7d74c045d966",
+    [
+      "OAI.NumberTheory.Transcendence.Geo.Topos.Defs"
+    ]
+  ]
+}

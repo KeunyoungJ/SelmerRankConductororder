@@ -1,0 +1,46 @@
+import SelmerRank.TernaryCubicMinorFive01345Coefficients
+import Mathlib.Tactic.LinearCombination
+
+set_option autoImplicit false
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 12000
+noncomputable section
+open Matrix MvPolynomial
+open scoped Classical
+
+namespace SelmerRank
+variable {R : Type} [CommRing R]
+
+private theorem cubicMinor_01345_laplace (M : Matrix (Fin 6) (Fin 6) R) :
+  (M.submatrix ![0,1,2,3,4] ![0,1,3,4,5]).det = (-1:R)^4 * M 4 0 * (M.submatrix ![0,1,2,3] ![1,3,4,5]).det + ((-1:R)^5 * M 4 1 * (M.submatrix ![0,1,2,3] ![0,3,4,5]).det + ((-1:R)^6 * M 4 3 * (M.submatrix ![0,1,2,3] ![0,1,4,5]).det + ((-1:R)^7 * M 4 4 * (M.submatrix ![0,1,2,3] ![0,1,3,5]).det + ((-1:R)^8 * M 4 5 * (M.submatrix ![0,1,2,3] ![0,1,3,4]).det + 0)))) := by
+  rw [Matrix.det_succ_row _ (Fin.last 4)]
+  simp only [Fin.sum_univ_succ,Fin.sum_univ_zero,Matrix.submatrix_submatrix,Matrix.submatrix_apply]
+  have hr : (![0,1,2,3,4] : Fin 5→Fin 6) ∘ (Fin.last 4).succAbove = ![0,1,2,3] := by
+    funext x; fin_cases x <;> rfl
+  have hc0 : (![0,1,3,4,5] : Fin 5→Fin 6) ∘ (0:Fin 5).succAbove = ![1,3,4,5] := by
+    funext x; fin_cases x <;> rfl
+  have hc1 : (![0,1,3,4,5] : Fin 5→Fin 6) ∘ (Fin.succ (0:Fin 4)).succAbove = ![0,3,4,5] := by
+    funext x; fin_cases x <;> rfl
+  have hc2 : (![0,1,3,4,5] : Fin 5→Fin 6) ∘ (Fin.succ (Fin.succ (0:Fin 3))).succAbove = ![0,1,4,5] := by
+    funext x; fin_cases x <;> rfl
+  have hc3 : (![0,1,3,4,5] : Fin 5→Fin 6) ∘ (Fin.succ (Fin.succ (Fin.succ (0:Fin 2)))).succAbove = ![0,1,3,5] := by
+    funext x; fin_cases x <;> rfl
+  have hc4 : (![0,1,3,4,5] : Fin 5→Fin 6) ∘ (Fin.succ (Fin.succ (Fin.succ (Fin.succ (0:Fin 1))))).succAbove = ![0,1,3,4] := by
+    funext x; fin_cases x <;> rfl
+  simp only [hr,hc0,hc1,hc2,hc3,hc4]
+  rfl
+
+theorem cubicMinor_01345_det (a : Fin 10→R) : (cubicMinor_01345 a).det = (a 0)^0*cubicMinor_01345_0 a + (a 0)^1*cubicMinor_01345_1 a + (a 0)^2*cubicMinor_01345_2 a + (a 0)^3*cubicMinor_01345_3 a := by
+  have h : (cubicMinor_01345 a).det = (-1:R)^4 * ternaryCubicDiscriminantMatrix a 4 0 * (cubicMinor_1345 a).det + ((-1:R)^5 * ternaryCubicDiscriminantMatrix a 4 1 * (cubicMinor_0345 a).det + ((-1:R)^6 * ternaryCubicDiscriminantMatrix a 4 3 * (cubicMinor_0145 a).det + ((-1:R)^7 * ternaryCubicDiscriminantMatrix a 4 4 * (cubicMinor_0135 a).det + ((-1:R)^8 * ternaryCubicDiscriminantMatrix a 4 5 * (cubicMinor_0134 a).det + 0)))) := by
+    simpa only [cubicMinor_01345,cubicMinor_1345,cubicMinor_0345,cubicMinor_0145,cubicMinor_0135,cubicMinor_0134] using cubicMinor_01345_laplace (ternaryCubicDiscriminantMatrix a)
+  rw [h]
+  rw [cubicMinor_1345_det,cubicMinor_0345_det,cubicMinor_0145_det,cubicMinor_0135_det,cubicMinor_0134_det]
+  rw [cubicMinor_1345_decomp,cubicMinor_0345_decomp,cubicMinor_0145_decomp,cubicMinor_0135_decomp,cubicMinor_0134_decomp,cubicPenultimateRow_0_decomp,cubicPenultimateRow_1_decomp,cubicPenultimateRow_3_decomp,cubicPenultimateRow_4_decomp,cubicPenultimateRow_5_decomp]
+  have hcoeff0 := cubicMinor_01345_coeff_0 a
+  have hcoeff1 := cubicMinor_01345_coeff_1 a
+  have hcoeff2 := cubicMinor_01345_coeff_2 a
+  have hcoeff3 := cubicMinor_01345_coeff_3 a
+  generalize cubicMinor_01345_0 a = z0, cubicMinor_01345_1 a = z1, cubicMinor_01345_2 a = z2, cubicMinor_01345_3 a = z3, cubicMinor_0134_0 a = z4, cubicMinor_0134_1 a = z5, cubicMinor_0134_2 a = z6, cubicMinor_0135_0 a = z7, cubicMinor_0135_1 a = z8, cubicMinor_0135_2 a = z9, cubicMinor_0145_0 a = z10, cubicMinor_0145_1 a = z11, cubicMinor_0145_2 a = z12, cubicMinor_0345_0 a = z13, cubicMinor_0345_1 a = z14, cubicMinor_0345_2 a = z15, cubicMinor_1345_0 a = z16, cubicMinor_1345_1 a = z17, cubicPenultimateRow_0_0 a = z18, cubicPenultimateRow_0_1 a = z19, cubicPenultimateRow_1_0 a = z20, cubicPenultimateRow_1_1 a = z21, cubicPenultimateRow_3_0 a = z22, cubicPenultimateRow_4_0 a = z23, cubicPenultimateRow_5_0 a = z24 at hcoeff0 hcoeff1 hcoeff2 hcoeff3 ⊢
+  linear_combination (a 0)^0 * hcoeff0 + (a 0)^1 * hcoeff1 + (a 0)^2 * hcoeff2 + (a 0)^3 * hcoeff3
+
+end SelmerRank

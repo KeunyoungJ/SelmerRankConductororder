@@ -1,0 +1,10 @@
+SelmerRank.average_lt_one {K : Type} [Field K] [NumberField K] (F : SelmerRank.Family K)
+  (h : SelmerRank.FiniteCutoffs F) {B : ℝ} (hb : 1 / 6 < B) (ha : SelmerRank.AbsoluteBounds F h B) :
+  Filter.limsup (SelmerRank.rankAvg F h) Filter.atTop < 1
+SelmerRank.average_lt_baseline {K : Type} [Field K] [NumberField K] (F : SelmerRank.Family K)
+  (h : SelmerRank.FiniteCutoffs F) {B : ℝ} (hb : 0 < B) (ha : SelmerRank.CorankBounds F h B) :
+  Filter.limsup (SelmerRank.rankAvg F h) Filter.atTop < 21 / 20
+SelmerRank.equationClassEquiv {K : Type} [Field K] [NumberField K] : SelmerRank.IsoClass K ≃ SelmerRank.EquationClass K
+'SelmerRank.average_lt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerRank.average_lt_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SelmerRank.equationClassEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]

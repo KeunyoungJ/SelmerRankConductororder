@@ -1,0 +1,6 @@
+import SelmerRank.TernaryCubicMinorFive01234
+import SelmerRank.TernaryCubicMinorFive01235
+import SelmerRank.TernaryCubicMinorFive01245
+import SelmerRank.TernaryCubicMinorFive01345
+import SelmerRank.TernaryCubicMinorFive02345
+import SelmerRank.TernaryCubicMinorFive12345

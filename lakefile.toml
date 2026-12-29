@@ -1,0 +1,18 @@
+name = "SelmerRankFormalization"
+version = "0.1.0"
+srcDir = "Lean"
+defaultTargets = ["SelmerRank"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0-rc1"
+
+[[lean_lib]]
+name = "Conductor"
+
+[[lean_lib]]
+name = "SelmerRank"

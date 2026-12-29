@@ -1,0 +1,59 @@
+--- a/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean
++++ b/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean
+@@ -86,1 +86,0 @@
+-  let : AddMonoid.FG (𝓞 K) := AddMonoid.fg_of_addGroup_fg
+@@ -90,1 +89,0 @@
+-  let : AddMonoid.FG (𝓞 K) := AddMonoid.fg_of_addGroup_fg
+--- a/OAI/NumberTheory/Transcendence/Geo/Log/DiffSh.lean
++++ b/OAI/NumberTheory/Transcendence/Geo/Log/DiffSh.lean
+@@ -82,1 +82,1 @@
+-  constants Q (fun p => Set.range (a p)) _ a.good.open_range (Sheets.open_false _)
++  constants Q (fun p x => x ∈ Set.range (a p)) _ a.good.open_range (Sheets.open_false _)
+@@ -97,1 +97,1 @@
+-  constants P (fun p => Set.range ((A.eval _ p ()).comp σ)) _
++  constants P (fun p x => x ∈ Set.range ((A.eval _ p ()).comp σ)) _
+--- a/OAI/NumberTheory/Transcendence/Geo/Log/Diff.lean
++++ b/OAI/NumberTheory/Transcendence/Geo/Log/Diff.lean
+@@ -353,1 +353,1 @@
+-  constants Q (Set.range f) (fun _ => False)
++  constants Q (fun x => x ∈ Set.range f) (fun _ => False)
+@@ -357,1 +357,1 @@
+-  constants Q (Set.range f) (Set.range φ.map)
++  constants Q (fun x => x ∈ Set.range f) (fun x => x ∈ Set.range φ.map)
+--- a/OAI/NumberTheory/Transcendence/Geo/QC/Free.lean
++++ b/OAI/NumberTheory/Transcendence/Geo/QC/Free.lean
+@@ -362,2 +362,5 @@
+-  exact ⟨_, inter_mem (inter_mem hx hx') hb,
+-    (hU.mono fun _ h ↦ h.1.1).of_surjective (hf'.mono fun _ h ↦ h.1.2) (fun _ h ↦ h.2)⟩
++  refine ⟨U ∩ V ∩ {y | Surjective (f y)}, inter_mem (inter_mem hx hx') hb, ?_⟩
++  apply GenOn.of_surjective (f := f)
++  · exact hU.mono fun _ h ↦ h.1.1
++  · exact hf'.mono fun _ h ↦ h.1.2
++  · exact fun _ h ↦ h.2
+@@ -380,2 +383,5 @@
+-  exact ⟨_, inter_mem (inter_mem hx hx') hb,
+-    (hU.mono fun _ h ↦ h.1.1).of_bijective (hf'.mono fun _ h ↦ h.1.2) (fun _ h ↦ h.2)⟩
++  refine ⟨U ∩ V ∩ {y | Bijective (f y)}, inter_mem (inter_mem hx hx') hb, ?_⟩
++  apply FreeOn.of_bijective (f := f)
++  · exact hU.mono fun _ h ↦ h.1.1
++  · exact hf'.mono fun _ h ↦ h.1.2
++  · exact fun _ h ↦ h.2
+@@ -398,2 +404,5 @@
+-  exact ⟨_, inter_mem (inter_mem hx hx') hb,
+-    (hU.mono fun _ h ↦ h.1.1).of_bijective (hf'.mono fun _ h ↦ h.1.2) (fun _ h ↦ h.2)⟩
++  refine ⟨U ∩ V ∩ {y | Bijective (f y)}, inter_mem (inter_mem hx hx') hb, ?_⟩
++  apply PresOn.of_bijective (f := f)
++  · exact hU.mono fun _ h ↦ h.1.1
++  · exact hf'.mono fun _ h ↦ h.1.2
++  · exact fun _ h ↦ h.2
+--- a/OAI/NumberTheory/Transcendence/Geo/QC/Defs.lean
++++ b/OAI/NumberTheory/Transcendence/Geo/QC/Defs.lean
+@@ -312,3 +312,5 @@
+-  refine HomRegOn.homRegAt ?_ (inter_mem (inter_mem hU hV) hs)
+-  exact (hf'.mono (fun _ h ↦ h.1.1)).of_comp_surjective (fun _ h ↦ h.2)
+-    (hc'.mono (fun _ h ↦ h.1.2))
++  refine HomRegOn.homRegAt (U := U ∩ V ∩ {y | Surjective (f y)}) ?_ (inter_mem (inter_mem hU hV) hs)
++  apply HomRegOn.of_comp_surjective (f := f)
++  · exact hf'.mono (fun _ h ↦ h.1.1)
++  · exact fun _ h ↦ h.2
++  · exact hc'.mono (fun _ h ↦ h.1.2)

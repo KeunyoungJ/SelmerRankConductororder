@@ -1,0 +1,15 @@
+import SelmerRank.TernaryCubicMinorFour0123
+import SelmerRank.TernaryCubicMinorFour0124
+import SelmerRank.TernaryCubicMinorFour0125
+import SelmerRank.TernaryCubicMinorFour0134
+import SelmerRank.TernaryCubicMinorFour0135
+import SelmerRank.TernaryCubicMinorFour0145
+import SelmerRank.TernaryCubicMinorFour0234
+import SelmerRank.TernaryCubicMinorFour0235
+import SelmerRank.TernaryCubicMinorFour0245
+import SelmerRank.TernaryCubicMinorFour0345
+import SelmerRank.TernaryCubicMinorFour1234
+import SelmerRank.TernaryCubicMinorFour1235
+import SelmerRank.TernaryCubicMinorFour1245
+import SelmerRank.TernaryCubicMinorFour1345
+import SelmerRank.TernaryCubicMinorFour2345
